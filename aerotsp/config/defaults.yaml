@@ -1,0 +1,10 @@
+solver: ga
+seed: 42
+ga:
+  pop: 200
+  gens: 800
+  elite_frac: 0.05
+  mutation_rate: 0.2
+  tournament_size: 5
+  patience: 80
+  local_search_frac: 0.3
