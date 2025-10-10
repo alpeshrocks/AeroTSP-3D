@@ -1,0 +1,22 @@
+[project]
+name = "aerotsp"
+version = "0.1.0"
+description = "AeroTSP-3D: A 3D Traveling Salesman Problem toolkit with GA, heuristics, API, and 3D visualization."
+authors = [{name = "You", email = "you@example.com"}]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.23",
+    "pandas>=2.0",
+    "plotly>=5.15",
+    "typer>=0.9.0",
+    "fastapi>=0.111.0",
+    "uvicorn>=0.23.0",
+    "pydantic>=2.6.0",
+]
+
+[project.scripts]
+aerotsp = "aerotsp.cli:app"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
